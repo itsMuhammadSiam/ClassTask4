@@ -1,0 +1,19 @@
+body
+{
+    height: 12000px;
+}
+.box1
+{
+    width: 600px;
+    height: 400px;
+    background-color: aqua;
+    position: absolute;
+    position:absolute;
+    top: 20%;
+    left: 35%;
+}
+.child1{
+    width: 100px;
+    height: 100px;
+    border-radius: 30%;
+}
